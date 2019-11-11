@@ -11,6 +11,8 @@ A collection of `User Stories` that all concern a larger goal can be bundled up 
 
 Each Epic should place in its own `Epic Branch`, in which each `User Story` can be independently developed and added. When the Epic is complete, the branch can be moved to the pre-release phase by creating a pull request against the master branch, where regressive testing should be performed by the team. 
 
+Epic branch naming convention example: `feature/820-resource-graph-navigation`
+
 ### Bugs & Hotfixes
 Bugs or small fixes can be developed in their own branch and merged directly into the master branch after a reviewed pull-request, without the need for making an `Epic Branch`. The PR should be properly labeled with the issue it attempts to resolve with "fixes #123", for example. 
 
