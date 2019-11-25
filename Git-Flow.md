@@ -16,6 +16,8 @@ Epic branch naming convention example: `feature/820-resource-graph-navigation`
 ### Bugs & Hotfixes
 Bugs or small fixes can be developed in their own branch and merged directly into the master branch after a reviewed pull-request, without the need for making an `Epic Branch`. The PR should be properly labeled with the issue it attempts to resolve with "fixes #123", for example. 
 
+bugfix branch naming convention example: `bugfix/fix-list-styles`
+
 ### Breaking down tasks
 #### User Story
 Describes a discrete the user would like to perform, using `User Story` keywords like `AS A, I WANT, SO I CAN`. These tasks should be subdivided so that a single developer could pick up a User Story without being dependant on the progress of another. 
