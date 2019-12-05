@@ -24,7 +24,8 @@ Generally, all branches should have a corresponding issue, except for perhaps ho
 Once you have your feature branch squared away, you might have conflicts or changes in `master` as other stuff has been merged into `master` while you were creating a nice feature. In order to resolve this problem
 1. make a branch off of your feature branch, and make sure it's **not** labeled with a protected prefix like `feature/` such as `update-feature/my-cool-feature-master`
 2. merge `master` into your new branch
-3. make a PR into your feature branch. 
+3. make a PR into your feature branch.
+4. ask for reviews and merge. 🚨 **It's important to not  _squash and merge_!** 🚨
 4. profit! 
 
 ### Bugs & Hotfixes
