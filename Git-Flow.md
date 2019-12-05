@@ -13,6 +13,13 @@ Each Epic should place in its own `Epic Branch`, in which each `User Story` can 
 
 Epic branch naming convention example: `feature/820-resource-graph-navigation`
 
+### Naming your branches
+branches should only be name-spaced (having a meaningful prefix such as `bugfix/` or `feature`) when they're intended to be merged into master directly. If you're working on incremental additions to a feature branch, for example, simply name your branch `100-my-user-story`. 
+
+For each branch with an associated issue, no matter what kind of branch it's intended to be, be sure to reference the issue number, followed by a dash, and then a descriptive title in kebab case. 
+
+Generally, all branches should have a corresponding issue, except for perhaps hotfixes and bugfixes. 
+
 ### Updating & Resolving conflicts with master
 Once you have your feature branch squared away, you might have conflicts or changes in `master` as other stuff has been merged into `master` while you were creating a nice feature. In order to resolve this problem
 1. make a branch off of your feature branch, and make sure it's **not** labeled with a protected prefix like `feature/` such as `update-feature/my-cool-feature-master`
